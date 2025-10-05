@@ -1,0 +1,109 @@
+﻿ID,Título,Autor,Año,Categoría,Editorial,Precio,Cantidad
+101,Moby Dick #101,Fiódor Dostoyevski,1964,Historia,Anagrama,18.14,7
+102,La casa de los espíritus #102,Pablo Neruda,1992,Biografía,Penguin,11.62,20
+103,La Ilíada #103,Jane Austen,1885,Poesía,Penguin,40.54,5
+104,El Retrato de Dorian Gray #104,Franz Kafka,1857,Ciencia Ficción,Santillana,39.44,18
+105,La casa verde #105,Isabel Allende,1952,Historia,Reynal & Hitchcock,26.46,4
+106,El Principito #106,Ernesto Sábato,1896,Infantil,Santillana,34.12,12
+107,El túnel #107,Antoine de Saint-Exupéry,1887,Novela,Penguin,21.74,20
+108,Cien años de soledad #108,Julio Cortázar,2007,Infantil,Anagrama,6.84,13
+109,El Retrato de Dorian Gray #109,Miguel de Cervantes,1959,Ciencia Ficción,Secker & Warburg,18.07,13
+110,La Metamorfosis #110,Ernesto Sábato,1931,Fantasía,Debolsillo,26.99,11
+111,Cien años de soledad #111,Isabel Allende,1972,Fantasía,Santillana,35.16,11
+112,El amor en los tiempos del cólera #112,Miguel de Cervantes,1875,Novela,Debolsillo,30.81,16
+113,La Odisea #113,Víctor Hugo,1993,Fantasía,Alfaguara,19.2,20
+114,Cien años de soledad #114,Johann Wolfgang von Goethe,1876,Ensayo,Anagrama,6.57,7
+115,Madame Bovary #115,Gustave Flaubert,1991,Teatro,Anagrama,37.27,16
+116,Don Quijote de la Mancha #116,Isabel Allende,2022,Fantasía,Alfaguara,18.94,16
+117,El amor en los tiempos del cólera #117,Federico García Lorca,1964,Infantil,Sudamericana,21.18,10
+118,El Retrato de Dorian Gray #118,Bram Stoker,1994,Ensayo,Secker & Warburg,23.45,9
+119,La sombra del viento #119,Isabel Allende,1899,Infantil,Reynal & Hitchcock,29.09,16
+120,La tregua #120,Federico García Lorca,1916,Poesía,Santillana,40.15,16
+121,Los Miserables #121,Carlos Fuentes,1945,Infantil,Penguin,43.49,5
+122,Orgullo y Prejuicio #122,Jorge Luis Borges,1884,Fantasía,Planeta,12.92,4
+123,La casa verde #123,George Orwell,2008,Ensayo,Santillana,46.59,18
+124,Cantares #124,Juan Rulfo,1877,Historia,Anagrama,11.0,1
+125,El Aleph #125,Carlos Ruiz Zafón,1927,Infantil,Alfaguara,37.37,15
+126,Moby Dick #126,Carlos Ruiz Zafón,1912,Fantasía,Debolsillo,17.76,5
+127,La tregua #127,Carlos Ruiz Zafón,1948,Historia,Santillana,12.84,20
+128,Pedro Páramo #128,Johann Wolfgang von Goethe,1868,Ensayo,Secker & Warburg,21.42,15
+129,El Aleph #129,Miguel de Cervantes,2004,Poesía,Planeta,18.74,15
+130,El amor en los tiempos del cólera #130,George Orwell,1858,Fantasía,Santillana,7.01,17
+131,Rayuela #131,Johann Wolfgang von Goethe,1879,Ensayo,Debolsillo,30.2,20
+132,Orgullo y Prejuicio #132,Franz Kafka,2001,Teatro,Debolsillo,8.82,12
+133,Hamlet #133,Federico García Lorca,1877,Historia,Secker & Warburg,31.93,12
+134,Los Miserables #134,Antoine de Saint-Exupéry,2010,Biografía,Alfaguara,40.73,14
+135,Pedro Páramo #135,Homero,1944,Fantasía,Santillana,37.08,10
+136,El coronel no tiene quien le escriba #136,Julio Cortázar,1874,Ensayo,Santillana,49.55,2
+137,Orgullo y Prejuicio #137,Gustave Flaubert,1942,Novela,Secker & Warburg,38.26,5
+138,Los Miserables #138,Pablo Neruda,1884,Poesía,Secker & Warburg,36.93,6
+139,Bodas de sangre #139,María Dueñas,1947,Teatro,Planeta,27.41,7
+140,La ciudad y los perros #140,Carlos Ruiz Zafón,1867,Ensayo,Anagrama,33.54,17
+141,Cantares #141,Roberto Bolaño,1946,Teatro,Anagrama,20.26,3
+142,El coronel no tiene quien le escriba #142,Víctor Hugo,1952,Poesía,Penguin,36.1,14
+143,La casa verde #143,Franz Kafka,1882,Historia,Reynal & Hitchcock,15.48,13
+144,Como agua para chocolate #144,Víctor Hugo,1906,Biografía,Alfaguara,10.87,7
+145,Como agua para chocolate #145,Gustave Flaubert,2002,Teatro,Planeta,14.14,5
+146,Cien años de soledad #146,Fiódor Dostoyevski,1976,Fantasía,Sudamericana,18.95,5
+147,Como agua para chocolate #147,Bram Stoker,1904,Novela,Alfaguara,8.06,17
+148,1984 #148,Johann Wolfgang von Goethe,1993,Poesía,Reynal & Hitchcock,16.54,20
+149,Rayuela #149,Miguel de Cervantes,1905,Ensayo,Sudamericana,21.48,5
+150,Fausto #150,Fiódor Dostoyevski,1999,Biografía,Planeta,31.04,2
+151,La ciudad y los perros #151,Ernesto Sábato,1933,Fantasía,Santillana,21.95,20
+152,Cantares #152,Franz Kafka,2015,Fantasía,Penguin,8.97,19
+153,La Odisea #153,Carlos Ruiz Zafón,1939,Biografía,Anagrama,49.11,19
+154,La casa de los espíritus #154,Carlos Fuentes,1939,Ensayo,Secker & Warburg,18.33,17
+155,Cien años de soledad #155,Mario Benedetti,1873,Historia,Penguin,42.02,18
+156,Los Miserables #156,Jane Austen,1963,Teatro,Secker & Warburg,38.27,10
+157,Orgullo y Prejuicio #157,Roberto Bolaño,1874,Historia,Secker & Warburg,11.08,7
+158,La tregua #158,Homero,1860,Teatro,Penguin,21.31,10
+159,Cien años de soledad #159,Óscar Wilde,1947,Ciencia Ficción,Sudamericana,28.72,17
+160,Pedro Páramo #160,Mario Benedetti,1971,Fantasía,Anagrama,9.47,7
+161,El Aleph #161,Gustave Flaubert,1895,Novela,Secker & Warburg,27.5,7
+162,La Odisea #162,Herman Melville,1959,Historia,Debolsillo,41.56,7
+163,Cantares #163,Jane Austen,1924,Poesía,Secker & Warburg,43.58,19
+164,La Odisea #164,Jorge Luis Borges,1974,Infantil,Anagrama,10.78,11
+165,El túnel #165,Homero,1959,Biografía,Planeta,38.05,3
+166,Bodas de sangre #166,Mario Benedetti,2019,Ensayo,Secker & Warburg,48.49,9
+167,Rayuela #167,Fiódor Dostoyevski,1969,Poesía,Sudamericana,49.51,14
+168,Frankenstein #168,Alejo Carpentier,1932,Ciencia Ficción,Anagrama,38.28,4
+169,La sombra del viento #169,Johann Wolfgang von Goethe,1914,Infantil,Sudamericana,12.73,11
+170,La Metamorfosis #170,Jane Austen,1930,Poesía,Reynal & Hitchcock,45.46,7
+171,Drácula #171,Ernesto Sábato,1854,Teatro,Santillana,7.61,6
+172,La tregua #172,Julio Cortázar,1990,Ensayo,Reynal & Hitchcock,33.64,14
+173,Cien años de soledad #173,Mary Shelley,1916,Teatro,Debolsillo,33.33,9
+174,La sombra del viento #174,Gabriela Mistral,1938,Teatro,Alfaguara,47.35,11
+175,Drácula #175,Gabriela Mistral,1969,Historia,Anagrama,47.89,17
+176,La Odisea #176,Bram Stoker,1858,Novela,Santillana,23.99,2
+177,Pedro Páramo #177,Juan Rulfo,1908,Infantil,Debolsillo,23.74,1
+178,El amor en los tiempos del cólera #178,Antoine de Saint-Exupéry,1916,Historia,Sudamericana,47.33,3
+179,1984 #179,Antoine de Saint-Exupéry,1860,Novela,Reynal & Hitchcock,42.83,14
+180,La casa de los espíritus #180,Carlos Fuentes,1901,Fantasía,Planeta,35.09,10
+181,Frankenstein #181,Johann Wolfgang von Goethe,1868,Fantasía,Reynal & Hitchcock,12.07,5
+182,Madame Bovary #182,Gabriela Mistral,1995,Fantasía,Sudamericana,27.07,13
+183,Drácula #183,Fiódor Dostoyevski,1869,Fantasía,Alfaguara,23.09,3
+184,Bodas de sangre #184,Pablo Neruda,1938,Fantasía,Debolsillo,19.83,13
+185,Bodas de sangre #185,Gabriel García Márquez,1858,Infantil,Penguin,17.88,6
+186,La Odisea #186,Carlos Ruiz Zafón,1986,Novela,Anagrama,15.03,11
+187,El Principito #187,George Orwell,1989,Poesía,Reynal & Hitchcock,29.55,5
+188,Orgullo y Prejuicio #188,Miguel de Cervantes,1898,Novela,Sudamericana,8.45,1
+189,Drácula #189,María Dueñas,2004,Biografía,Debolsillo,44.59,15
+190,Don Quijote de la Mancha #190,Johann Wolfgang von Goethe,2009,Infantil,Santillana,5.79,10
+191,La sombra del viento #191,Gabriel García Márquez,1906,Teatro,Reynal & Hitchcock,17.45,6
+192,El túnel #192,Antoine de Saint-Exupéry,2001,Teatro,Anagrama,8.18,11
+193,1984 #193,Jorge Luis Borges,1952,Poesía,Reynal & Hitchcock,26.99,5
+194,1984 #194,Jane Austen,1884,Poesía,Secker & Warburg,38.8,2
+195,Como agua para chocolate #195,Pablo Neruda,1986,Poesía,Sudamericana,9.58,17
+196,1984 #196,Gabriel García Márquez,1983,Novela,Planeta,31.08,17
+197,Hamlet #197,Gustave Flaubert,1972,Historia,Penguin,8.41,4
+198,Drácula #198,Víctor Hugo,1952,Fantasía,Reynal & Hitchcock,43.65,17
+199,Como agua para chocolate #199,Carlos Ruiz Zafón,1996,Teatro,Sudamericana,48.51,18
+200,Hamlet #200,Franz Kafka,1976,Fantasía,Penguin,35.84,7
+201,Nuevo libro de prueba #201,Rene,2025,Educativo,Copilot Press,25.99,10
+201,Nuevo libro de prueba #201,Rene,2025,Educativo,Copilot Press,25.99,10
+201,Nuevo libro de prueba #201,Rene,2025,Educativo,Copilot Press,25.99,10
+202,prueba parcial,rene,2025,evaluacion,rene,100.0,1
+203,mili,mili,0,mili,mili,0.0,1
+204,eu,eu,0,eu,eu,100.0,2
+205,s,s,1,s,s,1.2,1
+206,prueba,rene,0,prueba,uees,100.0,1
