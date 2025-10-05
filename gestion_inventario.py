@@ -4,11 +4,11 @@ def cargarInventario(): #Lee el archivo inventario.csv y carga los datos en una 
     libros = []
     try:
         with open('Inventario.csv', 'r', encoding='utf-8-sig') as archivo:
-            lector = csv.reader(archivo)
-            encabezados = next(lector)  # Saltar encabezados por falla al intentar leer con id
+            inventario = csv.reader(archivo)
+            encabezados = next(inventario)  # Saltar encabezados por falla al intentar leer con id
             
             print("=== INVENTARIO DE LIBROS ===") #aqui imprimimos la lista de libros con las columnas segun el csv
-            for fila in lector:
+            for fila in inventario:
                 if len(fila) >= 8:
                     libro = {
                         'ID': int(fila[0]),
